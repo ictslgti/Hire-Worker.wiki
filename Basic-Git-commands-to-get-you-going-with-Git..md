@@ -1,9 +1,9 @@
 ## Create a working copy of a local repository:
-Wamp Server - C:\wamp64\www> git clone https://github.com/ictslgti/EHS.git
+Wamp Server - C:\wamp64\www> git clone https://github.com/ictslgti/Hire-Worker.git
 or
-xampp Server - C:\xampp\htdocs git clone https://github.com/ictslgti/EHS.git
+xampp Server - C:\xampp\htdocs git clone https://github.com/ictslgti/Hire-Worker.git
 
-C:\wamp64\www> cd EHS or C:\xampp\htdocs> cd EHS 
+C:\wamp64\www> cd Hire-Worker or C:\xampp\htdocs> cd Hire-Worker
 
 ## Configure the author name and email address to be used with your commits.
 git config --global user.name YOUR USERNAME                                                                                                                     
