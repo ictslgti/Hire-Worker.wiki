@@ -6,7 +6,7 @@ xampp Server - C:\xampp\htdocs git clone https://github.com/ictslgti/EHS.git
 C:\wamp64\www> cd EHS or C:\xampp\htdocs> cd EHS 
 
 ## Configure the author name and email address to be used with your commits.
-git config --global user.name YOUR USERNAME
+git config --global user.name YOUR USERNAME                                                                                                                     
 git config --global user.email YOUR EMAIL
 
 ## Fetch and merge changes on the remote server to your working directory:
