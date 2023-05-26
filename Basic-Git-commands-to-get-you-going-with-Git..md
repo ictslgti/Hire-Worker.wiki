@@ -1,6 +1,6 @@
 ## Create a working copy of a local repository:
-Wamp Server - C:\wamp64\www> git clone https://github.com/ictslgti/Hire-Worker.git
-or
+Wamp Server - C:\wamp64\www> git clone https://github.com/ictslgti/Hire-Worker.git                                                                          
+or                                                                                                                                                                        
 xampp Server - C:\xampp\htdocs git clone https://github.com/ictslgti/Hire-Worker.git
 
 C:\wamp64\www> cd Hire-Worker or C:\xampp\htdocs> cd Hire-Worker
