@@ -706,7 +706,7 @@ href="file:///C:/Users/suman/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 <!--[if gte mso 10]>
 
  /* Style Definitions */
